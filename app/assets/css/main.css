@@ -1,0 +1,32 @@
+@import "tailwindcss";
+@import "@nuxt/ui";
+
+@theme static {
+  --font-sans: Poppins, sans-serif;
+
+  --color-green-50: #effdf5;
+  --color-green-100: #d9fbe8;
+  --color-green-200: #b3f5d1;
+  --color-green-300: #75edae;
+  --color-green-400: #00dc82;
+  --color-green-500: #00c16a;
+  --color-green-600: #00a155;
+  --color-green-700: #007f45;
+  --color-green-800: #016538;
+  --color-green-900: #0a5331;
+  --color-green-950: #052e16;
+
+  --color-melon-50: #fef4f2;
+  --color-melon-100: #ffe6e1;
+  --color-melon-200: #ffd2c8;
+  --color-melon-300: #ffc1b4;
+  --color-melon-400: #fd856c;
+  --color-melon-500: #f55e3e;
+  --color-melon-600: #e24220;
+  --color-melon-700: #be3417;
+  --color-melon-800: #9d2e17;
+  --color-melon-900: #822c1a;
+  --color-melon-950: #471308;
+
+
+}
