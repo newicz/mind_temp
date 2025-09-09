@@ -8,7 +8,7 @@ export default defineAppConfig({
   ui: {
     colors: {
       primary: 'melon',
-      neutral: 'slate',
+      neutral: 'storm-dust',
     },
     button: {
       defaultVariants: {

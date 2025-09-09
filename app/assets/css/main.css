@@ -123,5 +123,9 @@
     button {
       @apply rounded-xl md:text-xs sm:text-xs;
     }
+
+    input {
+      @apply w-[45%] p-3 border-0 border-b-1 text-storm-dust-500 text-sm focus:outline-none focus:border-melon-500
+    }
   }
 }
